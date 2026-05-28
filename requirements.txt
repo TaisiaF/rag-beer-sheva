@@ -1,0 +1,9 @@
+chromadb
+sentence-transformers
+rank-bm25
+google-genai
+pandas
+tabulate
+numpy
+scikit-learn
+python-dotenv

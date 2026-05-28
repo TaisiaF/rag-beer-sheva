@@ -1,0 +1,37 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+.env
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS
+
+.DS_Store
+Thumbs.db
+
+# HuggingFace cache
+
+.cache/
+
+# ChromaDB
+
+chroma/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
